@@ -196,6 +196,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
@@ -220,6 +221,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0128-longest-consecutive-sequence](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -300,6 +302,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0169-majority-element) |
