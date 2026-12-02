@@ -108,6 +108,7 @@
 | [0647-palindromic-substrings](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0647-palindromic-substrings) |
 | [0696-count-binary-substrings](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0696-count-binary-substrings) |
 | [1021-remove-outermost-parentheses](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [2000-reverse-prefix-of-word](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -159,6 +160,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0547-number-of-provinces) |
+| [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -194,11 +196,13 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0112-path-sum) |
 | [0547-number-of-provinces](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0547-number-of-provinces) |
+| [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0547-number-of-provinces) |
+| [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |
@@ -237,6 +241,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0860-lemonade-change](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0860-lemonade-change) |
+| [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -316,6 +321,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0409-longest-palindrome) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0442-find-all-duplicates-in-an-array) |
+| [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Sliding Window
 |  |
@@ -334,6 +340,7 @@
 | [0229-majority-element-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0229-majority-element-ii) |
 | [0414-third-maximum-number](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0442-find-all-duplicates-in-an-array) |
+| [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Prefix Sum
