@@ -85,6 +85,7 @@
 | [0234-palindrome-linked-list](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2000-reverse-prefix-of-word) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
 | ------- |
@@ -116,6 +117,7 @@
 | [2409-count-days-spent-together](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
 |  |
@@ -376,6 +378,7 @@
 | [0415-add-strings](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0415-add-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3925-concatenate-array-with-reverse](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3925-concatenate-array-with-reverse) |
 ## Backtracking
 |  |
