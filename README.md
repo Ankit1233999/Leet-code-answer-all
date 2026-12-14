@@ -259,6 +259,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2295-replace-elements-in-an-array) |
@@ -321,6 +322,7 @@
 | [0647-palindromic-substrings](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0647-palindromic-substrings) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Combinatorics
 |  |
 | ------- |
@@ -438,6 +440,7 @@
 | [0063-unique-paths-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0079-word-search) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## DP on Trees
 |  |
 | ------- |
