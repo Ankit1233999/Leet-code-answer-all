@@ -172,6 +172,7 @@
 | [0547-number-of-provinces](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -210,6 +211,7 @@
 | [0547-number-of-provinces](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -259,6 +261,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2097-valid-arrangement-of-pairs) |
@@ -440,6 +443,7 @@
 | [0063-unique-paths-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0079-word-search) |
+| [1992-find-all-groups-of-farmland](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## DP on Trees
 |  |
