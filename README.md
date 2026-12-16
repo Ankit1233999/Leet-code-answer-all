@@ -275,6 +275,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3364-minimum-positive-sum-subarray) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3925-concatenate-array-with-reverse) |
 ## Greedy
 |  |
@@ -326,6 +327,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Combinatorics
 |  |
 | ------- |
