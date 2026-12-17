@@ -276,6 +276,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3925-concatenate-array-with-reverse) |
 ## Greedy
 |  |
@@ -487,4 +488,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2301-match-substring-after-replacement) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
