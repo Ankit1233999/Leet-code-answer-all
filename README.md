@@ -39,6 +39,7 @@
 | [0096-unique-binary-search-trees](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0384-shuffle-an-array) |
 | [0415-add-strings](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0415-add-strings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1352-product-of-the-last-k-numbers) |
@@ -506,4 +507,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
