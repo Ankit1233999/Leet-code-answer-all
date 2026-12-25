@@ -42,6 +42,7 @@
 | [0319-bulb-switcher](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0384-shuffle-an-array) |
 | [0415-add-strings](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0415-add-strings) |
+| [0672-bulb-switcher-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2409-count-days-spent-together) |
@@ -176,6 +177,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1992-find-all-groups-of-farmland) |
@@ -207,6 +209,7 @@
 | [0090-subsets-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -215,6 +218,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0112-path-sum) |
 | [0547-number-of-provinces](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1992-find-all-groups-of-farmland) |
