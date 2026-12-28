@@ -292,6 +292,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3925-concatenate-array-with-reverse) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
@@ -401,6 +402,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3152-special-array-ii](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3152-special-array-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Randomized
 |  |
 | ------- |
