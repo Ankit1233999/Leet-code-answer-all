@@ -118,6 +118,7 @@
 | [0696-count-binary-substrings](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0696-count-binary-substrings) |
 | [1021-remove-outermost-parentheses](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2000-reverse-prefix-of-word) |
@@ -373,6 +374,7 @@
 | [0409-longest-palindrome](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0409-longest-palindrome) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Ankit1233999/Leet-code-answer-all/tree/master/2295-replace-elements-in-an-array) |
